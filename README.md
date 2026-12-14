@@ -6,7 +6,7 @@
 ---
 
 ## 👤 À propos de moi
-- 🎓 Étudiant en **Master 1 Architecture des Logicielles** à ESGI.
+- 🎓 Étudiant en **Master 1 Architecture des Logiciels** à ESGI.
 - 🛠️ Actuellement en train de travailler sur : **[Strigi]([https://github.com/Leupabo/Strigi])**.
 - 📫 Comment me joindre : **leo.piton.17@gmail.com**.
 
