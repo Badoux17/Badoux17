@@ -6,7 +6,7 @@
 ---
 
 ## 👤 À propos de moi
-- 🎓 Étudiant en **L3 Informatique** à l'Université de Bourgogne.
+- 🎓 Étudiant en **Master 1 Architecture des Logicielles** à ESGI.
 - 🛠️ Actuellement en train de travailler sur : **[Strigi]([https://github.com/Leupabo/Strigi])**.
 - 📫 Comment me joindre : **leo.piton.17@gmail.com**.
 
